@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:id="@+id/ll"
+    android:tag="layout/linear_my_item_0"
+    android:clipChildren="false"
+    android:layout_width="match_parent"
+    android:layout_height="50.5pt"
+    android:paddingHorizontal="15.5pt">
+    <ImageView
+        android:id="@+id/img_icon"
+        android:tag="binding_1"
+        android:layout_width="20pt"
+        android:layout_height="20pt"/>
+    <TextView
+        android:textSize="15sp"
+        android:textColor="#ffffff"
+        android:id="@+id/tv_title"
+        android:tag="binding_2"
+        android:layout_width="0pt"
+        android:layout_height="wrap_content"
+        android:includeFontPadding="false"
+        android:layout_weight="1"
+        android:layout_marginStart="10.5pt"/>
+    <ImageView
+        android:id="@+id/img_hot"
+        android:tag="binding_3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/my_list_icon_hot"
+        android:layout_marginHorizontal="9pt"/>
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/my_list_icon_arrow1"/>
+</LinearLayout>

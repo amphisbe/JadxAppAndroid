@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:tag="layout/winning_record_item_0"
+    android:layout_width="match_parent"
+    android:layout_height="40pt">
+    <TextView
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#ff6f17"
+        android:tag="binding_1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:drawablePadding="4pt"
+        android:layout_weight="1"
+        android:layout_marginStart="15pt"
+        app:drawableStartCompat="@drawable/task_list_icon_coins"/>
+    <TextView
+        android:textSize="11sp"
+        android:textColor="@color/color_999"
+        android:tag="binding_2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"/>
+</LinearLayout>

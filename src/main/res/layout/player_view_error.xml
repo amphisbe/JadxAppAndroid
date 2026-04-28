@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="@android:color/black"
+    android:focusable="true"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:textSize="13sp"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:id="@+id/errorMsg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="30pt"/>
+    <TextView
+        android:textSize="13sp"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:id="@+id/errorTip"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10pt"
+        android:layout_marginHorizontal="8pt"/>
+    <com.hjq.shape.view.ShapeTextView
+        android:textSize="14sp"
+        android:textColor="#fff"
+        android:gravity="center"
+        android:id="@+id/errorBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="30pt"
+        android:layout_marginTop="15pt"
+        android:paddingHorizontal="23pt"
+        app:shape_endColor="#ff174f"
+        app:shape_radius="30pt"
+        app:shape_startColor="#ff7250"/>
+</LinearLayout>

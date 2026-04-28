@@ -1,0 +1,326 @@
+package com.google.android.gms.internal.ads;
+
+import androidx.annotation.Nullable;
+import java.util.List;
+
+/* JADX INFO: loaded from: classes2.dex */
+public final class zzx {
+
+    @Nullable
+    private byte[] zzA;
+    private int zzB;
+
+    @Nullable
+    private zzk zzC;
+    private int zzD;
+    private int zzE;
+    private int zzF;
+    private int zzG;
+    private int zzH;
+    private int zzI;
+    private int zzJ;
+    private int zzK;
+    private int zzL;
+
+    @Nullable
+    private String zza;
+
+    @Nullable
+    private String zzb;
+    private List zzc;
+
+    @Nullable
+    private String zzd;
+    private int zze;
+    private int zzf;
+    private int zzg;
+    private int zzh;
+    private int zzi;
+
+    @Nullable
+    private String zzj;
+
+    @Nullable
+    private zzav zzk;
+
+    @Nullable
+    private String zzl;
+
+    @Nullable
+    private String zzm;
+    private int zzn;
+    private int zzo;
+
+    @Nullable
+    private List zzp;
+
+    @Nullable
+    private zzs zzq;
+    private long zzr;
+    private boolean zzs;
+    private int zzt;
+    private int zzu;
+    private int zzv;
+    private int zzw;
+    private float zzx;
+    private int zzy;
+    private float zzz;
+
+    public /* synthetic */ zzx(zzz zzzVar, zzy zzyVar) {
+        this.zza = zzzVar.zza;
+        this.zzb = zzzVar.zzb;
+        this.zzc = zzzVar.zzc;
+        this.zzd = zzzVar.zzd;
+        this.zze = zzzVar.zze;
+        this.zzf = zzzVar.zzf;
+        this.zzh = zzzVar.zzh;
+        this.zzi = zzzVar.zzi;
+        this.zzj = zzzVar.zzk;
+        this.zzk = zzzVar.zzl;
+        this.zzl = zzzVar.zzn;
+        this.zzm = zzzVar.zzo;
+        this.zzn = zzzVar.zzp;
+        this.zzo = zzzVar.zzq;
+        this.zzp = zzzVar.zzr;
+        this.zzq = zzzVar.zzs;
+        this.zzr = zzzVar.zzt;
+        this.zzs = zzzVar.zzu;
+        this.zzt = zzzVar.zzv;
+        this.zzu = zzzVar.zzw;
+        this.zzv = zzzVar.zzx;
+        this.zzw = zzzVar.zzy;
+        this.zzx = zzzVar.zzz;
+        this.zzy = zzzVar.zzA;
+        this.zzz = zzzVar.zzB;
+        this.zzA = zzzVar.zzC;
+        this.zzB = zzzVar.zzD;
+        this.zzC = zzzVar.zzE;
+        this.zzD = zzzVar.zzF;
+        this.zzE = zzzVar.zzG;
+        this.zzF = zzzVar.zzH;
+        this.zzG = zzzVar.zzI;
+        this.zzH = zzzVar.zzJ;
+        this.zzI = zzzVar.zzK;
+        this.zzJ = zzzVar.zzL;
+        this.zzK = zzzVar.zzM;
+        this.zzL = zzzVar.zzN;
+    }
+
+    public final zzx zzB(int i7) {
+        this.zzJ = i7;
+        return this;
+    }
+
+    public final zzx zzC(int i7) {
+        this.zzh = i7;
+        return this;
+    }
+
+    public final zzx zzD(int i7) {
+        this.zzE = i7;
+        return this;
+    }
+
+    public final zzx zzE(@Nullable String str) {
+        this.zzj = str;
+        return this;
+    }
+
+    public final zzx zzF(@Nullable zzk zzkVar) {
+        this.zzC = zzkVar;
+        return this;
+    }
+
+    public final zzx zzG(@Nullable String str) {
+        this.zzl = zzay.zze(str);
+        return this;
+    }
+
+    public final zzx zzH(int i7) {
+        this.zzL = i7;
+        return this;
+    }
+
+    public final zzx zzI(int i7) {
+        this.zzK = i7;
+        return this;
+    }
+
+    public final zzx zzJ(int i7) {
+        this.zzw = i7;
+        return this;
+    }
+
+    public final zzx zzK(int i7) {
+        this.zzv = i7;
+        return this;
+    }
+
+    public final zzx zzL(@Nullable zzs zzsVar) {
+        this.zzq = zzsVar;
+        return this;
+    }
+
+    public final zzx zzM(int i7) {
+        this.zzH = i7;
+        return this;
+    }
+
+    public final zzx zzN(int i7) {
+        this.zzI = i7;
+        return this;
+    }
+
+    public final zzx zzO(float f5) {
+        this.zzx = f5;
+        return this;
+    }
+
+    public final zzx zzP(boolean z3) {
+        this.zzs = true;
+        return this;
+    }
+
+    public final zzx zzQ(int i7) {
+        this.zzu = i7;
+        return this;
+    }
+
+    public final zzx zzR(int i7) {
+        this.zza = Integer.toString(i7);
+        return this;
+    }
+
+    public final zzx zzS(@Nullable String str) {
+        this.zza = str;
+        return this;
+    }
+
+    public final zzx zzT(@Nullable List list) {
+        this.zzp = list;
+        return this;
+    }
+
+    public final zzx zzU(@Nullable String str) {
+        this.zzb = str;
+        return this;
+    }
+
+    public final zzx zzV(List list) {
+        this.zzc = zzfyq.zzl(list);
+        return this;
+    }
+
+    public final zzx zzW(@Nullable String str) {
+        this.zzd = str;
+        return this;
+    }
+
+    public final zzx zzX(int i7) {
+        this.zzn = i7;
+        return this;
+    }
+
+    public final zzx zzY(int i7) {
+        this.zzo = i7;
+        return this;
+    }
+
+    public final zzx zzZ(int i7) {
+        this.zzD = i7;
+        return this;
+    }
+
+    public final zzx zzaa(@Nullable zzav zzavVar) {
+        this.zzk = zzavVar;
+        return this;
+    }
+
+    public final zzx zzab(int i7) {
+        this.zzG = i7;
+        return this;
+    }
+
+    public final zzx zzac(int i7) {
+        this.zzi = i7;
+        return this;
+    }
+
+    public final zzx zzad(float f5) {
+        this.zzz = f5;
+        return this;
+    }
+
+    public final zzx zzae(@Nullable byte[] bArr) {
+        this.zzA = bArr;
+        return this;
+    }
+
+    public final zzx zzaf(int i7) {
+        this.zzf = i7;
+        return this;
+    }
+
+    public final zzx zzag(int i7) {
+        this.zzy = i7;
+        return this;
+    }
+
+    public final zzx zzah(@Nullable String str) {
+        this.zzm = zzay.zze(str);
+        return this;
+    }
+
+    public final zzx zzai(int i7) {
+        this.zzF = i7;
+        return this;
+    }
+
+    public final zzx zzaj(int i7) {
+        this.zze = i7;
+        return this;
+    }
+
+    public final zzx zzak(int i7) {
+        this.zzB = i7;
+        return this;
+    }
+
+    public final zzx zzal(long j) {
+        this.zzr = j;
+        return this;
+    }
+
+    public final zzx zzam(int i7) {
+        this.zzt = i7;
+        return this;
+    }
+
+    public final zzz zzan() {
+        return new zzz(this);
+    }
+
+    public zzx() {
+        this.zzc = zzfyq.zzn();
+        this.zzh = -1;
+        this.zzi = -1;
+        this.zzn = -1;
+        this.zzo = -1;
+        this.zzr = Long.MAX_VALUE;
+        this.zzt = -1;
+        this.zzu = -1;
+        this.zzv = -1;
+        this.zzw = -1;
+        this.zzx = -1.0f;
+        this.zzz = 1.0f;
+        this.zzB = -1;
+        this.zzD = -1;
+        this.zzE = -1;
+        this.zzF = -1;
+        this.zzG = -1;
+        this.zzJ = -1;
+        this.zzK = 1;
+        this.zzL = 0;
+        this.zzg = 0;
+    }
+}

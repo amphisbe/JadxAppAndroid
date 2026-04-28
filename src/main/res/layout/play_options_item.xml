@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/play_options_item_0"
+    android:layout_width="match_parent"
+    android:layout_height="50pt">
+    <TextView
+        android:textSize="15sp"
+        android:textColor="#f0f0f0"
+        android:gravity="center"
+        android:id="@+id/item"
+        android:tag="binding_1"
+        android:background="@drawable/play_options_item_selector"
+        android:layout_width="match_parent"
+        android:layout_height="50pt"/>
+    <ImageView
+        android:layout_gravity="top|center_horizontal"
+        android:tag="binding_2"
+        android:layout_width="wrap_content"
+        android:layout_height="13pt"
+        android:layout_marginTop="2pt"
+        android:src="@drawable/quality_list_icon_vip"
+        android:adjustViewBounds="true"/>
+</FrameLayout>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/ali_drama_fragment_0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:id="@+id/cover"
+        android:tag="binding_1"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"/>
+    <com.drake.statelayout.StateLayout
+        android:id="@+id/state"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:error_layout="@layout/state_page_drama_error"
+        app:loading_layout="@layout/state_page_drama_loading">
+        <TextureView
+            android:id="@+id/textureView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+    </com.drake.statelayout.StateLayout>
+    <com.example.shortsky.modules.drama.ali.VideoSubtitleView
+        android:layout_gravity="bottom"
+        android:id="@+id/subtitleView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="260pt"
+        android:layout_marginHorizontal="50pt"/>
+    <com.bytedance.sdk.shortplay.api.view.PSPlayLoadingView
+        android:layout_gravity="center"
+        android:id="@+id/loadingView"
+        android:visibility="gone"
+        android:layout_width="36pt"
+        android:layout_height="36pt"/>
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@+id/playIc"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/player_icon_play"/>
+    <FrameLayout
+        android:id="@+id/overlays"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</FrameLayout>

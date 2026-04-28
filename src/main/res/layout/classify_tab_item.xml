@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:id="@+id/tab"
+    android:tag="layout/classify_tab_item_0"
+    android:layout_width="match_parent"
+    android:layout_height="32pt">
+    <TextView
+        android:textSize="13sp"
+        android:textColor="@color/white"
+        android:tag="binding_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <ImageView
+        android:tag="binding_2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/library_icon_more_open"
+        android:layout_marginStart="3pt"/>
+</LinearLayout>

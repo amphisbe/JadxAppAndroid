@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/item"
+    android:tag="layout/withdraw_type_item_2_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <View
+        android:background="#343443"
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"/>
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:layout_width="match_parent"
+        android:layout_height="45pt">
+        <ImageView
+            android:tag="binding_1"
+            android:layout_width="15pt"
+            android:layout_height="15pt"/>
+        <TextView
+            android:textSize="13sp"
+            android:textColor="@color/white"
+            android:tag="binding_2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="6pt"/>
+        <ImageView
+            android:tag="binding_3"
+            android:layout_width="12pt"
+            android:layout_height="12pt"
+            android:src="@drawable/task_icon_check"/>
+    </LinearLayout>
+</LinearLayout>

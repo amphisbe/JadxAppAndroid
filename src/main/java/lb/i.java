@@ -1,0 +1,8 @@
+package lb;
+
+import java.util.Iterator;
+
+/* JADX INFO: loaded from: classes4.dex */
+public interface i {
+    Iterator iterator();
+}

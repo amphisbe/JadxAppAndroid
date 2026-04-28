@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.maggie.stroketextviewlibrary.StrokeTextView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:textSize="23sp"
+    android:textStyle="bold"
+    android:textColor="@color/white"
+    android:gravity="center"
+    android:id="@+id/text"
+    android:tag="layout/subtitle_textview_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fontFamily="@font/source_han_sans_cn_medium"
+    android:lineHeight="50pt"
+    app:stroke="8"
+    app:strokeColor="#202020"/>

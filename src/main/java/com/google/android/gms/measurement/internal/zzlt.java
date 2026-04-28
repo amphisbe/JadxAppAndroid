@@ -1,0 +1,17 @@
+package com.google.android.gms.measurement.internal;
+
+/* JADX INFO: loaded from: classes3.dex */
+final class zzlt extends zzav {
+    private final /* synthetic */ zzls zza;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public zzlt(zzls zzlsVar, zzjc zzjcVar) {
+        super(zzjcVar);
+        this.zza = zzlsVar;
+    }
+
+    @Override // com.google.android.gms.measurement.internal.zzav
+    public final void zzb() {
+        zzls.zzd(this.zza);
+    }
+}

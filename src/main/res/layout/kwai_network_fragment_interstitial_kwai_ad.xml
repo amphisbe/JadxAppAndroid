@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.kwai.network.framework.adCommon.view.BaseFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/ad_i18n_background_black"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.kwai.network.feature.interstitial.kwai.view.KwaiInterstitialBrowserCanvas
+        android:id="@+id/kwai_network_interstitial_canvas"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <com.kwai.network.framework.adCommon.view.DefaultEmptyView
+        android:id="@+id/kwai_network_interstitial_empty"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</com.kwai.network.framework.adCommon.view.BaseFrameLayout>

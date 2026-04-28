@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/indexFl"
+    android:tag="layout/anthology_index_item_0"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:tag="binding_1"
+        android:layout_width="49pt"
+        android:layout_height="49pt"/>
+    <ImageView
+        android:layout_gravity="start|bottom"
+        android:tag="binding_2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5pt"
+        android:src="@drawable/video_icon_current_play"
+        android:layout_marginStart="5pt"/>
+</FrameLayout>

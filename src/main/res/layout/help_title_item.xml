@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hjq.shape.layout.ShapeLinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/item"
+    android:tag="layout/help_title_item_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:shape_radius="10dp"
+    app:shape_solidColor="#202127">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:layout_width="match_parent"
+        android:layout_height="57pt"
+        android:paddingStart="16pt"
+        android:paddingEnd="16pt">
+        <ImageView
+            android:tag="binding_1"
+            android:layout_width="18pt"
+            android:layout_height="18pt"/>
+        <TextView
+            android:textStyle="bold"
+            android:textColor="#f0f0f0"
+            android:tag="binding_2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="5pt"/>
+        <ImageView
+            android:tag="binding_3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/library_icon_more_open"/>
+    </LinearLayout>
+    <View
+        android:tag="binding_4"
+        android:background="#1aebebeb"
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/contentRv"
+        android:tag="binding_5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</com.hjq.shape.layout.ShapeLinearLayout>

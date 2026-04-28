@@ -1,0 +1,15 @@
+package B;
+
+import android.app.LocaleManager;
+import android.os.LocaleList;
+
+/* JADX INFO: loaded from: classes.dex */
+public abstract class r {
+    public static LocaleList a(Object obj) {
+        return ((LocaleManager) obj).getApplicationLocales();
+    }
+
+    public static LocaleList b(Object obj) {
+        return ((LocaleManager) obj).getSystemLocales();
+    }
+}

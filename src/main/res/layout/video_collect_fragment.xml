@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.drake.brv.PageRefreshLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/page"
+    android:tag="layout/video_collect_fragment_0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:empty_layout="@layout/play_list_state_empty">
+    <com.hjq.shape.layout.ShapeRecyclerView
+        android:id="@+id/rv"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginHorizontal="16pt"/>
+</com.drake.brv.PageRefreshLayout>

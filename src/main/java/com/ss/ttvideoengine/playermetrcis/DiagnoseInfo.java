@@ -1,0 +1,11 @@
+package com.ss.ttvideoengine.playermetrcis;
+
+/* JADX INFO: loaded from: classes4.dex */
+public class DiagnoseInfo {
+    public double mCpuUsage = 0.0d;
+    public int mMemUsage = 0;
+    public int mPowerUsage = 0;
+    public long mPowerUsageTime = 0;
+    public long mCiticalTime = 0;
+    public long mEmergencyTime = 0;
+}

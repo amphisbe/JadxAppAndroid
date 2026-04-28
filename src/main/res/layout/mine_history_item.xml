@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.example.shortsky.common.view.RadiusCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/item"
+    android:tag="layout/mine_history_item_0"
+    android:layout_width="90pt"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="12pt"
+    app:rcv_bottomLeftRadiu="5dp"
+    app:rcv_bottomRightRadiu="5dp"
+    app:rcv_topLeftRadiu="5dp"
+    app:rcv_topRightRadiu="5dp">
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:tag="binding_1"
+            android:layout_width="90pt"
+            android:layout_height="160pt"
+            android:scaleType="centerCrop"/>
+        <TextView
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:layout_gravity="bottom"
+            android:tag="binding_2"
+            android:background="#b3000000"
+            android:paddingTop="8pt"
+            android:paddingBottom="8pt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:maxLines="2"
+            android:lines="2"
+            android:includeFontPadding="false"
+            android:paddingStart="10pt"
+            android:paddingEnd="10pt"/>
+    </FrameLayout>
+</com.example.shortsky.common.view.RadiusCardView>

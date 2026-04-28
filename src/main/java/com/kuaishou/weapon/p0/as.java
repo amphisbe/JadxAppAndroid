@@ -1,0 +1,146 @@
+package com.kuaishou.weapon.p0;
+
+import android.content.Context;
+import android.text.TextUtils;
+import com.kuaishou.weapon.p0.jni.Engine;
+import org.json.JSONArray;
+import org.json.JSONObject;
+
+/* JADX INFO: loaded from: classes3.dex */
+public class as extends de {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public JSONObject f21061a;
+
+    public as(Context context, int i7) {
+        if (Engine.loadSuccess) {
+            try {
+                Engine engine = Engine.getInstance(context);
+                int iIntValue = Integer.valueOf(ci.f21196d).intValue();
+                String strA = a(context);
+                if (TextUtils.isEmpty(strA)) {
+                    return;
+                }
+                String strEopq = engine.eopq(iIntValue, 0, i7, strA);
+                if (TextUtils.isEmpty(strEopq)) {
+                    return;
+                }
+                this.f21061a = new JSONObject(strEopq);
+            } catch (Throwable unused) {
+            }
+        }
+    }
+
+    private String a(Context context) {
+        try {
+            StringBuilder sb2 = new StringBuilder();
+            h hVarA = h.a(context, "re_po_rt");
+            sb2.append(hVarA.b(dd.f21336aa, 1));
+            sb2.append(hVarA.b(dd.f21332X, 1));
+            sb2.append(hVarA.b(dd.f21330V, 1));
+            sb2.append(hVarA.b(dd.f21334Z, 1));
+            sb2.append(hVarA.b(dd.f21337ab, 1));
+            sb2.append(hVarA.b(dd.aj, 1));
+            sb2.append(hVarA.b(dd.f21333Y, 1));
+            sb2.append(hVarA.b(dd.f21329U, 1));
+            sb2.append(hVarA.b(dd.am, 1));
+            sb2.append(hVarA.b(dd.ak, 1));
+            sb2.append(hVarA.b(dd.al, 1));
+            return sb2.toString();
+        } catch (Exception unused) {
+            return "";
+        }
+    }
+
+    public String b(String str) {
+        JSONObject jSONObject = this.f21061a;
+        if (jSONObject == null) {
+            return null;
+        }
+        try {
+            String string = jSONObject.getString(str);
+            return !TextUtils.isEmpty(string) ? string.replace("\n", "").replace("\t", " ") : string;
+        } catch (Exception unused) {
+            return null;
+        }
+    }
+
+    public JSONArray c(String str) {
+        JSONObject jSONObject = this.f21061a;
+        if (jSONObject == null) {
+            return null;
+        }
+        try {
+            String string = jSONObject.getString(str);
+            if (TextUtils.isEmpty(string) || string.length() <= 3) {
+                return null;
+            }
+            String strReplaceAll = string.replaceAll("\\n", "");
+            if (!TextUtils.isEmpty(strReplaceAll)) {
+                string = strReplaceAll;
+            }
+            JSONArray jSONArray = new JSONArray(string);
+            if (jSONArray.length() > 1) {
+                return jSONArray;
+            }
+            return null;
+        } catch (Exception unused) {
+            return null;
+        }
+    }
+
+    public JSONObject d(String str) {
+        JSONObject jSONObject = this.f21061a;
+        if (jSONObject == null) {
+            return null;
+        }
+        try {
+            String string = jSONObject.getString(str);
+            if (TextUtils.isEmpty(string) || string.length() <= 2) {
+                return null;
+            }
+            JSONObject jSONObject2 = new JSONObject(string);
+            if (jSONObject2.length() > 1) {
+                return jSONObject2;
+            }
+            return null;
+        } catch (Exception unused) {
+            return null;
+        }
+    }
+
+    public String e(String str) {
+        JSONObject jSONObject = this.f21061a;
+        if (jSONObject == null) {
+            return null;
+        }
+        try {
+            String string = jSONObject.getString(str);
+            if (TextUtils.isEmpty(string)) {
+                return null;
+            }
+            if (string.length() > 2) {
+                return string;
+            }
+            return null;
+        } catch (Exception unused) {
+            return null;
+        }
+    }
+
+    public String a(String str) {
+        JSONObject jSONObject = this.f21061a;
+        if (jSONObject == null) {
+            return null;
+        }
+        try {
+            return jSONObject.getString(str);
+        } catch (Exception unused) {
+            return null;
+        }
+    }
+
+    public JSONObject a() {
+        return this.f21061a;
+    }
+}

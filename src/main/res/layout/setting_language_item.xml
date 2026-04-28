@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:id="@+id/item"
+    android:tag="layout/setting_language_item_0"
+    android:layout_width="match_parent"
+    android:layout_height="57pt"
+    android:paddingStart="16pt"
+    android:paddingEnd="16pt">
+    <TextView
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#f0f0f0"
+        android:tag="binding_1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"/>
+    <ImageView
+        android:tag="binding_2"
+        android:layout_width="17pt"
+        android:layout_height="17pt"
+        android:src="@drawable/my_collect_check_current"/>
+</LinearLayout>

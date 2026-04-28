@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:tag="layout/coin_record_item_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="72.5pt"
+    android:paddingHorizontal="16pt">
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1">
+        <TextView
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#f0f0f0"
+            android:tag="binding_1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:includeFontPadding="false"/>
+        <TextView
+            android:textSize="12sp"
+            android:textColor="#747786"
+            android:tag="binding_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8pt"
+            android:includeFontPadding="false"/>
+    </LinearLayout>
+    <TextView
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:tag="binding_3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:includeFontPadding="false"
+        android:layout_marginStart="5pt"/>
+</LinearLayout>

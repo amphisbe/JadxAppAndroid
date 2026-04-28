@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/add"
+    android:tag="layout/video_collect_add_item_0"
+    android:layout_width="106pt"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="20pt">
+    <com.hjq.shape.layout.ShapeLinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="146pt"
+        app:shape_radius="8pt"
+        app:shape_solidColor="#1d1f2c">
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/collect_cover_add"/>
+        <TextView
+            android:textSize="13sp"
+            android:textColor="#ff4b4e60"
+            android:tag="binding_1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5pt"/>
+    </com.hjq.shape.layout.ShapeLinearLayout>
+</FrameLayout>

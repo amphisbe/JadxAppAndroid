@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/home_right_item_0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/icon"
+            android:tag="binding_1"
+            android:layout_width="50pt"
+            android:layout_height="50pt"/>
+        <com.hjq.shape.view.ShapeTextView
+            android:textSize="8sp"
+            android:textStyle="bold"
+            android:layout_gravity="bottom|center_horizontal"
+            android:tag="binding_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:includeFontPadding="false"
+            android:paddingHorizontal="6pt"
+            android:paddingVertical="3pt"
+            app:shape_radius="99dp"/>
+    </FrameLayout>
+</FrameLayout>

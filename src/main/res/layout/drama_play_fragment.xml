@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.drake.statelayout.StateLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/state"
+    android:tag="layout/drama_play_fragment_0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:loading_layout="@layout/state_page_loading_2">
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <FrameLayout
+            android:id="@+id/fragmentContainer"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+        <FrameLayout
+            android:layout_gravity="center"
+            android:id="@+id/playIcFl"
+            android:visibility="visible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <ImageView
+                android:id="@+id/playIc"
+                android:visibility="gone"
+                android:layout_width="50pt"
+                android:layout_height="50pt"
+                android:src="@drawable/player_icon_play"/>
+        </FrameLayout>
+        <com.example.shortsky.modules.drama.custom.CustomCoinsRewardsView
+            android:layout_gravity="end|bottom"
+            android:id="@+id/rewardsView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="384pt"
+            android:layout_marginEnd="10pt"/>
+    </FrameLayout>
+</com.drake.statelayout.StateLayout>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:id="@+id/rootLl"
+    android:tag="layout/rewards_invite_fragment_0"
+    android:background="#07080e"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:paddingBottom="2pt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:id="@+id/back"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3pt"
+            android:src="@drawable/return_ic"
+            android:paddingStart="12pt"
+            android:paddingVertical="5pt"/>
+        <net.lucode.hackware.magicindicator.MagicIndicator
+            android:id="@+id/topIndicator"
+            android:layout_width="wrap_content"
+            android:layout_height="44pt"/>
+    </LinearLayout>
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/vp2"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+</LinearLayout>

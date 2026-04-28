@@ -1,0 +1,42 @@
+package com.google.android.gms.internal.ads;
+
+import com.mbridge.msdk.playercommon.exoplayer2.util.MimeTypes;
+
+/* JADX INFO: loaded from: classes2.dex */
+final class zzait implements zzaiq {
+    private final int zza;
+    private final int zzb;
+    private final zzen zzc;
+
+    public zzait(zzfd zzfdVar, zzz zzzVar) {
+        zzen zzenVar = zzfdVar.zza;
+        this.zzc = zzenVar;
+        zzenVar.zzL(12);
+        int iZzp = zzenVar.zzp();
+        if (MimeTypes.AUDIO_RAW.equals(zzzVar.zzo)) {
+            int iZzk = zzex.zzk(zzzVar.zzI) * zzzVar.zzG;
+            if (iZzp == 0 || iZzp % iZzk != 0) {
+                zzea.zzf("BoxParsers", "Audio sample size mismatch. stsd sample size: " + iZzk + ", stsz sample size: " + iZzp);
+                iZzp = iZzk;
+            }
+        }
+        this.zza = iZzp == 0 ? -1 : iZzp;
+        this.zzb = zzenVar.zzp();
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzaiq
+    public final int zza() {
+        return this.zza;
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzaiq
+    public final int zzb() {
+        return this.zzb;
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzaiq
+    public final int zzc() {
+        int i7 = this.zza;
+        return i7 == -1 ? this.zzc.zzp() : i7;
+    }
+}

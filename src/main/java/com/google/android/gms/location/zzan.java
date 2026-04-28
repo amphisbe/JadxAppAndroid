@@ -1,0 +1,6 @@
+package com.google.android.gms.location;
+
+/* JADX INFO: loaded from: classes3.dex */
+interface zzan {
+    void zza();
+}

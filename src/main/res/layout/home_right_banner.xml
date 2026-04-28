@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:tag="layout/home_right_banner_0"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <com.zhpan.bannerview.BannerViewPager
+        android:id="@+id/banner"
+        android:layout_width="50pt"
+        android:layout_height="56pt"
+        android:layout_marginTop="10pt"
+        android:layout_marginEnd="9pt"/>
+    <ImageView
+        android:layout_gravity="end|top"
+        android:id="@+id/close"
+        android:layout_width="15pt"
+        android:layout_height="15pt"
+        android:src="@drawable/home_floating_icon_close"/>
+</FrameLayout>

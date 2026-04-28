@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:id="@+id/root"
+    android:tag="layout/dialog_state_page_error_0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:id="@+id/icon"
+        android:layout_width="165pt"
+        android:layout_height="wrap_content"
+        android:src="@drawable/default_icon_network"
+        android:adjustViewBounds="true"/>
+    <TextView
+        android:textSize="14sp"
+        android:textColor="#63687a"
+        android:gravity="center"
+        android:id="@+id/content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20pt"
+        android:layout_marginEnd="20pt"/>
+    <com.hjq.shape.view.ShapeTextView
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:id="@+id/retry"
+        android:paddingTop="10pt"
+        android:paddingBottom="10pt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="13pt"
+        android:includeFontPadding="false"
+        android:paddingStart="40pt"
+        android:paddingEnd="40pt"
+        app:shape_endColor="#ff276b"
+        app:shape_radius="100dp"
+        app:shape_startColor="#ff7256"/>
+</LinearLayout>

@@ -1,0 +1,48 @@
+package v2;
+
+import Za.J;
+import android.os.Bundle;
+import com.android.billingclient.api.AlternativeBillingOnlyAvailabilityListener;
+import com.android.billingclient.api.BillingResult;
+import com.android.billingclient.api.zzcg;
+import com.google.android.gms.internal.play_billing.zzah;
+import com.google.android.gms.internal.play_billing.zze;
+
+/* JADX INFO: loaded from: classes.dex */
+public final class e extends zzah {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final AlternativeBillingOnlyAvailabilityListener f38082a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final J f38083b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final int f38084c;
+
+    public /* synthetic */ e(AlternativeBillingOnlyAvailabilityListener alternativeBillingOnlyAvailabilityListener, J j, int i7) {
+        this.f38082a = alternativeBillingOnlyAvailabilityListener;
+        this.f38083b = j;
+        this.f38084c = i7;
+    }
+
+    @Override // com.google.android.gms.internal.play_billing.zzai
+    public final void zza(Bundle bundle) {
+        AlternativeBillingOnlyAvailabilityListener alternativeBillingOnlyAvailabilityListener = this.f38082a;
+        int i7 = this.f38084c;
+        J j = this.f38083b;
+        if (bundle == null) {
+            BillingResult billingResult = com.android.billingclient.api.k.k;
+            j.A(zzcg.zzb(67, 14, billingResult), i7);
+            alternativeBillingOnlyAvailabilityListener.onAlternativeBillingOnlyAvailabilityResponse(billingResult);
+            return;
+        }
+        int iZzb = zze.zzb(bundle, "BillingClient");
+        BillingResult billingResultA = com.android.billingclient.api.k.a(iZzb, zze.zzh(bundle, "BillingClient"));
+        if (iZzb != 0) {
+            zze.zzl("BillingClient", "isAlternativeBillingOnlyAvailableAsync() failed. Response code: " + iZzb);
+            j.A(zzcg.zzb(23, 14, billingResultA), i7);
+        }
+        alternativeBillingOnlyAvailabilityListener.onAlternativeBillingOnlyAvailabilityResponse(billingResultA);
+    }
+}

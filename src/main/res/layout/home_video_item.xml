@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/item"
+    android:tag="layout/home_video_item_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="15pt">
+    <ImageView
+        android:tag="binding_1"
+        android:layout_width="match_parent"
+        android:layout_height="228pt"
+        android:scaleType="centerCrop"/>
+    <TextView
+        android:textSize="14sp"
+        android:textColor="#f0f0f0"
+        android:ellipsize="end"
+        android:tag="binding_2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="9pt"
+        android:maxLines="2"
+        android:minLines="2"
+        android:includeFontPadding="false"/>
+</LinearLayout>

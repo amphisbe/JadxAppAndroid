@@ -1,0 +1,31 @@
+package com.hjq.language;
+
+import android.app.Application;
+import android.content.ComponentCallbacks;
+import android.content.res.Configuration;
+
+/* JADX INFO: loaded from: classes3.dex */
+final class ConfigurationObserver implements ComponentCallbacks {
+    private final Application mApplication;
+
+    private ConfigurationObserver(Application application) {
+        this.mApplication = application;
+    }
+
+    public static void register(Application application) {
+        application.registerComponentCallbacks(new ConfigurationObserver(application));
+    }
+
+    @Override // android.content.ComponentCallbacks
+    public void onConfigurationChanged(Configuration configuration) {
+        if (configuration == null || MultiLanguages.isSystemLanguage(this.mApplication)) {
+            return;
+        }
+        Application application = this.mApplication;
+        LanguagesUtils.updateConfigurationChanged(application, configuration, MultiLanguages.getAppLanguage(application));
+    }
+
+    @Override // android.content.ComponentCallbacks
+    public void onLowMemory() {
+    }
+}

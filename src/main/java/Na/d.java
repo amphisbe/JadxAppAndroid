@@ -1,0 +1,28 @@
+package Na;
+
+import Za.AbstractC0685y;
+import Za.B;
+import ka.InterfaceC3787B;
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: loaded from: classes4.dex */
+public final class d extends o {
+    public d(byte b8) {
+        super(Byte.valueOf(b8));
+    }
+
+    @Override // Na.g
+    public final AbstractC0685y a(InterfaceC3787B module) {
+        Intrinsics.checkNotNullParameter(module, "module");
+        ha.i iVarC = module.c();
+        iVarC.getClass();
+        B bS = iVarC.s(ha.k.f32846h);
+        Intrinsics.checkNotNullExpressionValue(bS, "getByteType(...)");
+        return bS;
+    }
+
+    @Override // Na.g
+    public final String toString() {
+        return ((Number) this.f5978a).intValue() + ".toByte()";
+    }
+}

@@ -1,0 +1,20 @@
+package com.google.android.gms.internal.fido;
+
+import m.AbstractC3879d;
+
+/* JADX INFO: loaded from: classes2.dex */
+public final class zzcr {
+    public static Object zza(Object obj, int i7) {
+        if (obj != null) {
+            return obj;
+        }
+        throw new NullPointerException(AbstractC3879d.k(i7, "at index "));
+    }
+
+    public static Object[] zzb(Object[] objArr, int i7) {
+        for (int i9 = 0; i9 < i7; i9++) {
+            zza(objArr[i9], i9);
+        }
+        return objArr;
+    }
+}

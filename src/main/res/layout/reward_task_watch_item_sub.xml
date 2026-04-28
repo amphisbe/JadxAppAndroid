@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hjq.shape.layout.ShapeLinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:tag="layout/reward_task_watch_item_sub_0"
+    android:layout_width="65pt"
+    android:layout_height="80pt"
+    app:shape_radius="7.5pt"
+    app:shape_solidColor="#31323b">
+    <ImageView
+        android:layout_width="19pt"
+        android:layout_height="19pt"
+        android:src="@drawable/task_top_icon_coins"/>
+    <TextView
+        android:textSize="11sp"
+        android:textStyle="normal"
+        android:textColor="#ffffff"
+        android:id="@+id/tv_coin"
+        android:tag="binding_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6.5pt"
+        android:includeFontPadding="false"/>
+</com.hjq.shape.layout.ShapeLinearLayout>
